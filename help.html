@@ -1,1 +1,56 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Amato Texture Syncの日本語操作マニュアル"><title>エラー対処 | Amato Texture Sync</title><link rel="stylesheet" href="assets/manual.css"></head><body><a class="skip" href="#content">本文へ</a><header><div class="mast"><a class="brand" href="index.html"><span>AT</span> Amato Texture Sync</a><span class="version">v0.2.17 開発版</span></div></header><div class="frame"><nav aria-label="マニュアル"><ul><li><a href="index.html">操作マニュアル</a></li><li><a href="setup.html">導入</a></li><li><a href="sync.html">Stage 1 同期</a></li><li><a href="uv.html">Stage 2 UVガイド</a></li><li><a href="help.html" aria-current="page">エラー対処</a></li><li><a href="rollback.html">削除・旧版復帰</a></li></ul></nav><main id="content"><div class="page-head"><div><h1>公開・同期に失敗したとき</h1><p>表示された状態から、確認する場所を絞ります。</p></div></div><article><dl><dt>EXEが未設定、またはCaptureと接続できない</dt><dd>Runtimeの展開一式とEXEのパス、Add-onとのBuild IDの一致を確認します。</dd><dt>停止確認待ち、または復元未確認</dt><dd>Blenderの「停止確認を再試行」を使います。正式Imageの参照と元ファイルを確認してから保存します。</dd><dt>UV Mapや投影方式が一致しない</dt><dd>アクティブMesh、UV Map名、FlatのImage TextureとUV Mapの直接接続を確認します。</dd><dt>PNGの所有者を確認できない、またはStage 1が使用中</dt><dd>既存のPNGと履歴を保管します。所有者が異なるときは、新しい専用PNGパスを選びます。同じ対象で同期中なら先に同期を終了し、正式Imageが戻ってから再実行します。</dd><dt>UV重複検査が終わらない</dt><dd>輪郭が密集すると待ち時間が延びる場合があります。Escで中止できます。検査失敗時は表示された面と理由を確認します。</dd><dt>PNGは公開できたがCSPに反映されない</dt><dd>CSPで対応するレイヤーと参照パスを確認し、「ファイルオブジェクトを更新」を選びます。</dd><dt>「使い方・マニュアル」でブラウザを開けない</dt><dd>Windowsの既定のWebブラウザを確認し、インターネットに接続できる状態で再試行します。</dd></dl></article></main></div><footer><span>Amato Texture Sync · 日本語操作マニュアル</span><a href="index.html">目次へ ↑</a></footer></body></html>
+<!doctype html><html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Amato Texture Syncの日本語操作マニュアル"><title>エラー対処 | Amato Texture Sync</title><link rel="stylesheet" href="assets/manual.css"></head>
+<body>
+<a class="skip" href="#content">本文へ</a><header>
+<div class="mast">
+<a class="brand" href="index.html"><span>AT</span> Amato Texture Sync</a><span class="version">v0.2.17 開発版</span></div>
+</header>
+<div class="frame">
+<nav aria-label="マニュアル">
+<ul>
+<li>
+<a href="index.html">操作マニュアル</a></li>
+<li>
+<a href="setup.html">導入</a></li>
+<li>
+<a href="sync.html">Stage 1 同期</a></li>
+<li>
+<a href="uv.html">Stage 2 UVガイド</a></li>
+<li>
+<a href="help.html" aria-current="page">エラー対処</a></li>
+<li>
+<a href="rollback.html">削除・旧版復帰</a></li>
+</ul>
+</nav>
+<main id="content">
+<div class="page-head">
+<div>
+<h1>公開・同期に失敗したとき</h1>
+<p>表示された状態から、確認する場所を絞ります。</p>
+</div>
+</div>
+<article>
+<dl>
+<dt>EXEが未設定、またはCaptureと接続できない</dt>
+<dd>Runtimeの展開一式とEXEのパス、Add-onとのBuild IDの一致を確認します。</dd>
+<dt>停止確認待ち、または復元未確認</dt>
+<dd>Blenderの「停止確認を再試行」を使います。正式Imageの参照と元ファイルを確認してから保存します。</dd>
+<dt>UV Mapや投影方式が一致しない</dt>
+<dd>アクティブMesh、UV Map名、FlatのImage TextureとUV Mapの直接接続を確認します。</dd>
+<dt>PNGの所有者を確認できない、またはStage 1が使用中</dt>
+<dd>既存のPNGと履歴を保管します。所有者が異なるときは、新しい専用PNGパスを選びます。同じ対象で同期中なら先に同期を終了し、正式Imageが戻ってから再実行します。</dd>
+<dt>UV重複検査が終わらない</dt>
+<dd>輪郭が密集すると待ち時間が延びる場合があります。Escで中止できます。検査失敗時は表示された面と理由を確認します。</dd>
+<dt>PNGは公開できたがCSPに反映されない</dt>
+<dd>CSPで対応するレイヤーと参照パスを確認し、「ファイルオブジェクトを更新」を選びます。</dd>
+<dt>「使い方・マニュアル」でブラウザを開けない</dt>
+<dd>Windowsの既定のWebブラウザを確認し、インターネットに接続できる状態で再試行します。</dd>
+</dl>
+</article>
+</main>
+</div>
+<footer>
+<span>Amato Texture Sync · 日本語操作マニュアル</span><a href="index.html">目次へ ↑</a></footer>
+</body>
+</html>
